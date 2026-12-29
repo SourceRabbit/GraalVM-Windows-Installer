@@ -1,3 +1,5 @@
+GraalVM 25.6|https://gds.oracle.com/download/graal/25i6/latest/graalvm-jdk-25i6-25_windows-x64_bin.zip
+GraalVM 25.6 Community Edition|https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_windows-x64_bin.zip
 GraalVM 25|https://download.oracle.com/graalvm/25/latest/graalvm-jdk-25_windows-x64_bin.zip
 GraalVM 25 Community Edition|https://github.com/graalvm/graalvm-ce-builds/releases/download/jdk-25.0.1/graalvm-community-jdk-25.0.1_windows-x64_bin.zip
 GraalVM Java 24|https://download.oracle.com/graalvm/24/latest/graalvm-jdk-24_windows-x64_bin.zip
